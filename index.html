@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang=«uk»>
+<head>
+  <meta charset=«UTF-8»>
+  <meta name=«viewport» content=«width=device-width, initial-scale=1.0»>
+  <title>КРОК — магазин взуття</title>
+  <link rel=«stylesheet» href=«style.css»>
+</head>
+<body>
+
+  <header>
+    <h1>КРОК</h1>
+    <nav>
+      <a href=«#catalog»>Каталог</a>
+      <a href=«#sizes»>Розміри</a>
+      <a href=«#delivery»>Доставка</a>
+      <a href=«#faq»>Питання</a>
+      <a href=«#cart»>Кошик (<span id=«cart-count»>0</span>)</a>
+      <button id=«theme» type=«button»>Темна тема</button>
+    </nav>
+  </header>
+
+  <section class=«banner»>
+    <h2>Взуття на кожен день</h2>
+    <p>Навчальний демо-магазин: товари та замовлення несправжні.</p>
+    <a class=«banner-link» href=«#catalog»>Переглянути каталог</a>
+  </section>
+
+  <section class=«features»>
+    <article>
+      <h3>👟 Зручність</h3>
+      <p>Моделі для прогулянок, спорту та свят.</p>
+    </article>
+    <article>
+      <h3>📏 Розміри</h3>
+      <p>Від 36 до 45, є таблиця довжини стопи.</p>
+    </article>
+    <article>
+      <h3>❤️ Обране</h3>
+      <p>Позначайте моделі, щоб повернутися до них.</p>
+    </article>
+  </section>
+
+  <main>
+    <section id=«catalog»>
+      <h2>Каталог</h2>
+      <div class=«filters»>
+        <button class=«filter active» data-type=«all»>Усі</button>
+        <button class=«filter» data-type=«sneakers»>Кросівки</button>
+        <button class=«filter» data-type=«boots»>Черевики</button>
+        <button class=«filter» data-type=«shoes»>Туфлі</button>
+      </div>
+      <div class=«tools»>
+        <label>Пошук
+          <input id=«search» type=«search» placeholder=«Назва моделі»>
+        </label>
+        <label>Сортування
+          <select id=«sort»>
+            <option value=«default»>За замовчуванням</option>
+            <option value=«cheap»>Спочатку дешевші</option>
+            <option value=«expensive»>Спочатку дорожчі</option>
+            <option value=«name»>За назвою</option>
+          </select>
+        </label>
+        <label class=«check»>
+          <input id=«only-favorites» type=«checkbox»> Лише обране
+        </label>
+      </div>
+      <p id=«found»></p>
+      <div id=«products» class=«products»></div>
+    </section>
+
+    <section id=«cart»>
+      <h2>Кошик</h2>
+      <ul id=«cart-list»></ul>
+      <p class=«total»>Разом: <span id=«total»>0</span> грн</p>
+      <button id=«clear» type=«button»>Очистити кошик</button>
+
+      <form id=«order-form» novalidate>
+        <h3>Оформлення замовлення (демо)</h3>
+        <p class=«note»>Дані нікуди не надсилаються.</p>
+        <label>Ім’я
+          <input id=«name» type=«text» autocomplete=«off»>
+        </label>
+        <label>Телефон
+          <input id=«phone» type=«tel» autocomplete=«off» placeholder=«10 цифр»>
+        </label>
+        <label>Місто
+          <input id=«city» type=«text» autocomplete=«off»>
+        </label>
+        <label>Доставка
+          <select id=«delivery-type»>
+            <option value=«post»>Відділення пошти (100 грн)</option>
+            <option value=«courier»>Кур’єр (180 грн)</option>
+            <option value=«shop»>Самовивіз (безкоштовно)</option>
+          </select>
+        </label>
+        <p>Доставка: <span id=«delivery-price»>0</span> грн</p>
+        <p class=«total»>До сплати: <span id=«final»>0</span> грн</p>
+        <button type=«submit»>Оформити замовлення</button>
+        <p id=«message» role=«status»></p>
+      </form>
+    </section>
+
+    <section id=«sizes»>
+      <h2>Таблиця розмірів</h2>
+      <table>
+        <thead>
+          <tr><th>Розмір</th><th>Довжина стопи, см</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>36</td><td>23</td></tr>
+          <tr><td>37</td><td>23,5</td></tr>
+          <tr><td>38</td><td>24,5</td></tr>
+          <tr><td>39</td><td>25</td></tr>
+          <tr><td>40</td><td>25,5</td></tr>
+          <tr><td>41</td><td>26,5</td></tr>
+          <tr><td>42</td><td>27</td></tr>
+<tr><td>43</td><td>27,5</td></tr>
+          <tr><td>44</td><td>28,5</td></tr>
+          <tr><td>45</td><td>29</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id=«delivery»>
+      <h2>Доставка</h2>
+      <ol>
+        <li>Додайте взуття в кошик.</li>
+        <li>Заповніть форму замовлення.</li>
+        <li>Виберіть спосіб доставки.</li>
+        <li>Від 5000 грн доставка безкоштовна.</li>
+      </ol>
+    </section>
+
+    <section id=«faq»>
+      <h2>Часті питання</h2>
+      <details>
+        <summary>Як вибрати розмір?</summary>
+        <p>Виміряйте стопу та порівняйте з таблицею розмірів.</p>
+      </details>
+      <details>
+        <summary>Чи можна купити насправді?</summary>
+        <p>Ні, це навчальний проєкт.</p>
+      </details>
+      <details>
+        <summary>Чи зберігається кошик?</summary>
+        <p>Так, у вашому браузері.</p>
+      </details>
+    </section>
+  </main>
+
+  <dialog id=«details-window» aria-labelledby=«details-name»>
+    <div id=«details-picture» class=«details-picture»></div>
+    <h3 id=«details-name»></h3>
+    <p id=«details-description»></p>
+    <ul>
+      <li>Матеріал: <span id=«details-material»></span></li>
+      <li>Розміри: <span id=«details-sizes»></span></li>
+      <li>Ціна: <span id=«details-price»></span> грн</li>
+    </ul>
+    <h4>Догляд за взуттям</h4>
+    <p id=«details-care»></p>
+    <button id=«details-close» type=«button»>Закрити</button>
+  </dialog>
+
+  <button id=«up» type=«button» aria-label=«Нагору»>↑</button>
+
+  <footer>© КРОК, навчальний проєкт</footer>
+
+  <script src=«script.js»></script>
+</body>
+</html>
