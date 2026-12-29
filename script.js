@@ -1,7 +1,7 @@
 const products = [
   {
     id: 1,
-    name: "Кросівки «Місто»",
+    name: "Кросівки “Місто”",
     type: "sneakers",
     price: 1800,
     picture: "👟",
@@ -11,7 +11,7 @@ const products = [
   },
   {
     id: 2,
-    name: "Кросівки «Біг»",
+    name: "Кросівки “Біг”",
     type: "sneakers",
     price: 2200,
     picture: "👟",
@@ -21,7 +21,7 @@ const products = [
   },
   {
     id: 3,
-    name: "Кросівки «Старт»",
+    name: "Кросівки “Старт”",
     type: "sneakers",
     price: 1500,
     picture: "👟",
@@ -31,7 +31,7 @@ const products = [
   },
   {
     id: 4,
-    name: "Кросівки «Ретро»",
+    name: "Кросівки “Ретро”",
     type: "sneakers",
     price: 2600,
     picture: "👟",
@@ -41,7 +41,7 @@ const products = [
   },
   {
     id: 5,
-    name: "Черевики «Зима»",
+    name: "Черевики “Зима”",
     type: "boots",
     price: 2900,
     picture: "🥾",
@@ -51,7 +51,7 @@ const products = [
   },
   {
     id: 6,
-    name: "Черевики «Гори»",
+    name: "Черевики “Гори”",
     type: "boots",
     price: 3400,
     picture: "🥾",
@@ -61,7 +61,7 @@ const products = [
   },
   {
     id: 7,
-    name: "Черевики «Осінь»",
+    name: "Черевики “Осінь”",
     type: "boots",
     price: 2500,
     picture: "🥾",
@@ -71,7 +71,7 @@ const products = [
   },
   {
     id: 8,
-    name: "Черевики «Парк»",
+    name: "Черевики “Парк”",
     type: "boots",
     price: 2300,
     picture: "🥾",
@@ -81,7 +81,7 @@ const products = [
   },
   {
     id: 9,
-    name: "Туфлі «Класика»",
+    name: "Туфлі “Класика”",
     type: "shoes",
     price: 2400,
     picture: "👞",
@@ -91,7 +91,7 @@ const products = [
   },
   {
     id: 10,
-    name: "Туфлі «Вечір»",
+    name: "Туфлі “Вечір”",
     type: "shoes",
     price: 2100,
     picture: "👠",
@@ -101,7 +101,7 @@ const products = [
   },
   {
     id: 11,
-    name: "Туфлі «Офіс»",
+    name: "Туфлі “Офіс”",
     type: "shoes",
     price: 1900,
     picture: "👞",
@@ -111,7 +111,7 @@ const products = [
   },
   {
     id: 12,
-    name: "Туфлі «Бал»",
+    name: "Туфлі “Бал”",
     type: "shoes",
     price: 2700,
     picture: "👠",
